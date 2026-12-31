@@ -111,3 +111,68 @@ If you want to systematically browse the complete tool ecosystem, these reposito
 | **infosecn1nja/Red-Teaming-Toolkit** | Red team open-source tool collection | https://github.com/infosecn1nja/Red-Teaming-Toolkit  |
 
 **Note**: The URLs in the table above are extracted from search results; some tools (such as Kali built-in tools) do not have a single GitHub link, so they are marked as "Kali built-in." Before using any tool, ensure you have explicit authorization for the target system.
+
+
+AGENTS
+**It is impossible to list "all" ethical hacking agents**—this is an emerging field, and new frameworks are constantly being released. According to the latest survey (2026), there are at least **13+ open-source autonomous AI penetration testing agents** available, along with numerous commercial platforms and academic research projects. Below is a categorized compilation of the main agents with official URLs.
+
+### Open-Source Autonomous Penetration Testing Agents (End-to-End)
+
+| Agent | Description | URL |
+|---|---|---|
+| **Strix** | Open-source autonomous AI agent system for application security testing; multi-agent orchestration, Docker sandbox, SARIF reporting; 96% pass rate on XBEN benchmark | https://github.com/usestrix/strix |
+| **PentAGI** | Fully autonomous AI agent system; Docker sandbox, 20+ built-in tools (nmap, metasploit, sqlmap), Neo4j knowledge graph | (See awesome-ai-pentesting list) |
+| **CyberStrikeAI** | AI-native security platform written in Go; Eino-driven agents, MCP-native tools, RAG knowledge base | (See awesome-ai-pentesting list) |
+| **ARTEX** | Self-hosted multi-agent penetration testing platform; planner chains attacks in shared asset graph, worker executes real tools | (See awesome-ai-pentesting list) |
+| **Cairn** | General-purpose state-space search engine; validated for autonomous penetration testing, searches for attack paths given origin and goal | (See awesome-ai-pentesting list) |
+| **VulnClaw** | AI penetration testing CLI; model-driven agent loop runs recon, vulnerability discovery, exploitation, reporting; evidence gate prevents hallucinated flags | (See awesome-ai-pentesting list) |
+| **Pentest-Swarm-AI** | AI agent swarm autonomous penetration testing; orchestrates recon, classification, exploitation, reporting specialists; supports bug bounty/CTF modes | (See awesome-ai-pentesting list) |
+| **Darkmoon** | Open-source autonomous AI penetration testing platform; orchestrates 80+ offensive tools, covers web/cloud/AD/K8s/API | (See awesome-ai-pentesting list) |
+| **Nebula** | AI penetration testing assistant; automates recon, note-taking, vulnerability analysis; includes human decision checkpoints | (See awesome-ai-pentesting list) |
+| **AIRecon** | Autonomous penetration testing agent; Kali Docker sandbox, Caido proxy integration, terminal UI | (See awesome-ai-pentesting list) |
+| **vulnerator-ai** | OODA loop penetration testing agent; driven by Hermes, runs Kali and Playwright browser; outputs ATT&CK-tagged reports | (See awesome-ai-pentesting list) |
+| **pwner** | Agentic network and AD penetration testing CLI; drives nmap, nuclei, impacket, netexec, kerbrute; supports offline local models | (See awesome-ai-pentesting list) |
+| **Shannon** | Autonomous AI penetration tester for web applications and APIs; analyzes source code, maps attack paths, runs real exploits; "no exploit, no report" | (See awesome-ai-pentesting list) |
+
+### Bug Bounty / Vulnerability Discovery Agents
+
+| Agent | Description | URL |
+|---|---|---|
+| **Agentic Bug Hunter** | Finds real, reportable bugs; supports HackerOne/Bugcrowd/Intigriti/Immunefi; standalone CLI or Claude Code plugin | https://github.com/Awarexone/Agentic-Bug-Hunter |
+| **rhodawk-bounty-hunter** | Terminal-first bug bounty agent; deterministic recon pipeline + LLM brain; scope-first, fail-closed | PyPI package `rhodawk-bounty-hunter` |
+
+### General-Purpose Penetration Testing Agents / Frameworks
+
+| Agent | Description | URL |
+|---|---|---|
+| **Kerkov** | Open-source AI penetration testing/compliance/CTF tool; supports Red/Purple/Blue modes; multi-agent coordination, approval rules | https://github.com/Kerkov-Security/kerkov |
+| **CyberClaw** | Browser-operated full penetration testing workflow; model-led loop, evidence-level anti-hallucination gate | https://github.com/Lord1Egypt/CyberClaw |
+| **GhostNet** | Self-propagating penetration testing "ghost"; model decides actions, not hardcoded workflows; MIT license | https://github.com/Fato07/ghostnet |
+| **OpenClaw** | Orchestration layer + LLM + Telegram interface; allows non-experts to issue high-level requests, agent autonomously selects tools | (See IEEE paper) |
+| **buccaneer** | Rust-written autonomous AI penetration testing agent; local model by default, deterministic authorization gate, MCP-native | https://github.com/qompassai/buccaneer |
+
+### Academic Research Projects
+
+| Agent/Project | Description | Source |
+|---|---|---|
+| **Hackphyr** | Fine-tuned 7B Zephyr model; local penetration testing agent; 85%+ win rate in simple scenarios, 23-50% in complex scenarios | IEEE/ACM paper |
+| **VulnBot** | Multi-agent collaborative autonomous penetration testing framework | arXiv |
+| **xOffense** | LLM reasoning embedded in feedback-driven pipeline | Academic paper |
+
+### Commercial / Enterprise AI Agent Security Platforms (OWASP Listing)
+
+The following are AI agent security testing platforms listed by OWASP, used to evaluate the security of AI agents themselves (not penetration testing agents):
+
+| Platform | Description |
+|---|---|
+| **Highflame RED** | Autonomous adversarial testing of AI agents; automatic reconnaissance of target capabilities, tool/access privileges |
+| **AgentWarden** | Evaluates AI agents and connected MCP tools; surfaces exfiltration and misuse risks |
+| **AIRT (Zenity)** | Automated red teaming and risk scanning; multi-turn attack simulation, CI/CD integration |
+| **Palo Alto Prisma AIRS** | AI red teaming module; automated attack simulation, agent artifact scanning |
+| **HiltLock AI Red-Teaming** | Commercial automated adversarial testing platform; covers chat assistants, RAG, APIs, MCP servers, autonomous agents |
+
+### Important Notes
+
+1. **"All" does not exist**: The above list is compiled from the latest 2026 surveys and open-source project directories, but new agents are emerging continuously. The awesome-ai-pentesting list is the best continuously updated entry point.
+2. **Security risks**: These agents are capable of autonomously executing penetration testing workflows. Research reports indicate that some frameworks (ARTEX, Cairn, CyberStrikeAI, PentAGI, HexStrike AI) have been associated with actual attack campaigns. Use only in **authorized environments you own or have explicit written permission to test**.
+3. **Readiness varies**: Some projects (such as GhostNet) clearly state they are only suitable for lab/CTF use and are not yet ready for real client engagements.
