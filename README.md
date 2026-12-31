@@ -114,6 +114,9 @@ If you want to systematically browse the complete tool ecosystem, these reposito
 
 
 AGENTS
+
+
+
 **It is impossible to list "all" ethical hacking agents**—this is an emerging field, and new frameworks are constantly being released. According to the latest survey (2026), there are at least **13+ open-source autonomous AI penetration testing agents** available, along with numerous commercial platforms and academic research projects. Below is a categorized compilation of the main agents with official URLs.
 
 ### Open-Source Autonomous Penetration Testing Agents (End-to-End)
