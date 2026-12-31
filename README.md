@@ -179,3 +179,61 @@ The following are AI agent security testing platforms listed by OWASP, used to e
 1. **"All" does not exist**: The above list is compiled from the latest 2026 surveys and open-source project directories, but new agents are emerging continuously. The awesome-ai-pentesting list is the best continuously updated entry point.
 2. **Security risks**: These agents are capable of autonomously executing penetration testing workflows. Research reports indicate that some frameworks (ARTEX, Cairn, CyberStrikeAI, PentAGI, HexStrike AI) have been associated with actual attack campaigns. Use only in **authorized environments you own or have explicit written permission to test**.
 3. **Readiness varies**: Some projects (such as GhostNet) clearly state they are only suitable for lab/CTF use and are not yet ready for real client engagements.
+
+
+
+
+
+RESEARCH ARTICLE 
+
+
+
+
+
+**"All" 2026 AI security research papers cannot be exhaustively listed**—the field is too broad and new papers appear continuously. However, based on the available search results, the following 2026 papers directly related to ethical hacking and AI security can be compiled. They are organized by theme below.
+
+### Penetration Testing & Offensive AI Agents
+
+| Paper Title | Core Content | URL |
+|---|---|---|
+| **WiFiPenTester: Advancing Wireless Ethical Hacking with Governed GenAI** | GenAI-assisted wireless penetration testing system; LLM for target ranking and attack feasibility assessment; emphasizes human-in-the-loop and governance mechanisms | https://arxiv.org/abs/2601.23092  |
+| **PentestLLM: A Cyber Kill Chain-driven Multi-Agent LLM Framework Enabling Automatic Penetration Testing** | Cyber Kill Chain-driven multi-agent LLM framework for automated penetration testing | IEEE Xplore (Conference: July 2026)  |
+| **LLM-Driven Automated Penetration Testing: Architectures, Benchmarks, and Safety Considerations** | Unified LLM-driven automated penetration testing framework; covers architecture, benchmarks, and safety controls | IEEE Xplore (Added: January 2026)  |
+| **Building adaptative and transparent cyber agents with local language models** | Hackphyr: 7B Zephyr fine-tuned local penetration testing agent; 85%+ win rate on simple scenarios, 23-50% on complex scenarios | Expert Systems with Applications (June 2026)  |
+
+### LLM Red Teaming & Jailbreak Bypass
+
+| Paper Title | Core Content | URL |
+|---|---|---|
+| **Bypassing Guardrails: Lessons Learned from Red Teaming ChatGPT** | Systematic red teaming evaluation of ChatGPT; reveals guardrail bypass cases across five risk scenarios | ACM TOSEM (April 2026)  |
+| **On Large Language Models for Effective Red Teaming** | Systematic framework studying how LLM security, general capability, and parameter scale affect red teaming attack effectiveness | ACL Anthology (EMNLP 2026)  |
+| **Automatic Red Teaming LLM-Based Agents With Model Context Protocol Tools** | AutoMalTool: automated red teaming framework generating malicious MCP tools to manipulate agent behavior | IEEE Xplore (May 2026)  |
+
+### Agent Security & Governance
+
+| Paper Title | Core Content | URL |
+|---|---|---|
+| **AgentBounds: Don't Let the Agent Choose the Evidence** | Agent-selected evidence leads to out-of-scope actions; proposes independent evidence acquisition and runtime guard | https://arxiv.org/abs/2612.45306  |
+| **Traceable Autonomy: Identity, Scope Enforcement, and Containment in a Closed-Loop Red/Blue Agent Pipeline** | Real (non-simulated) closed-loop red/blue agent system; SPIFFE identity, hash-chained logs, enforced scope policies | Zenodo (September 2026)  |
+| **On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents** | PlanTERS framework; formal verification of prompt injection relative security; Isabelle/HOL mechanized proofs | arXiv:2611.11506  |
+| **Evaluation and Hardening of LLM System Instructions Against Extraction via Encoding Attacks** | Encoding attack-based system instruction extraction; high success rates across 4 models and 46 instructions | IEEE Xplore (November 2026)  |
+
+### LLM Behavioral Manipulation & Safety Degradation
+
+| Paper Title | Core Content | URL |
+|---|---|---|
+| **Postural Manipulation: How Semantically Benign Context Changes What an LLM Is Before It Acts** | Formally defines "postural manipulation"; semantically benign context causes directional behavioral shifts in frontier LLMs | Zenodo (March 2026)  |
+| **The Atmosphere Attack: Postural Manipulation and the Hidden Threat in Agentic AI** | Full empirical record of postural manipulation in agentic pipelines; three-agent propagation findings | Zenodo (March 2026)  |
+| **The Broken-Window Effect: Post-Failure Safety Degradation in Language Models** | Post-failure safety degradation (PFSD); 30.7 percentage point increase in follow-up attack success after unsafe responses | https://arxiv.org/abs/2612.48235  |
+
+### Capability Theft & Model Security
+
+| Paper Title | Core Content | URL |
+|---|---|---|
+| **From Service Access to Capability Theft: Cloning Task-Solving Capabilities of Proprietary LLM Agents onto Weak Open-Weight Agents** | CapaTheft: reconstructing proprietary agent capabilities on weak open-weight agents; task pass rate improved by 30%+ | https://arxiv.org/abs/2609.07131  |
+
+### Notes
+
+1. **Coverage limitations**: The above list is compiled from search results and does not represent all 2026 AI security papers. The search results lack systematic coverage of top conference proceedings (such as IEEE S&P, USENIX Security, CCS, NDSS).
+2. **URL accessibility**: Some IEEE Xplore and ACM papers require institutional subscriptions to access full texts; arXiv and Zenodo links are open access.
+3. **Recommendation**: For more comprehensive coverage, monitor arXiv `cs.CR` and `cs.AI` daily updates, as well as the official proceedings pages of top security conferences.
