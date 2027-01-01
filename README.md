@@ -234,6 +234,75 @@ RESEARCH ARTICLE
 
 ### Notes
 
+
+
+
+
+
+
+
+
+AI Security Cheat Code
+
+
+
+
+
+
+
+
+**There is no single "cheat code" document called "2026 Latest AI Security Cheat Code"**. The actual situation is: the 2026 AI security offensive and defensive landscape is composed of multiple authoritative guides, cheat sheets, and open-source skill libraries, each covering different levels (from OWASP Top 10 to prompt injection payloads, to agent red teaming skills).
+
+Below is the core "cheat code-level" resources available in 2026, organized by category with URLs.
+
+### Core Risk Frameworks (Must-Read)
+
+| Resource | Content | URL |
+|---|---|---|
+| **OWASP Top 10 for LLM Applications 2026** | Latest edition of the authoritative risk list: Prompt Injection, Sensitive Information Disclosure, Excessive Agency, Supply Chain, Data and Model Poisoning, Unbounded Consumption, Misinformation, Hidden Context Exposure, Vector and Embedding Weaknesses, Improper Output Handling | https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/  |
+| **OWASP GenAI LLM Top 10 Project Home** | Continuously updated project page | https://genai.owasp.org/llm-top-10/  |
+
+### Prompt Injection & Jailbreak Cheat Sheets
+
+| Resource | Content | URL |
+|---|---|---|
+| **NICCS LLM Prompt Injection Cheat Sheet** (US Government) | One-page field guide covering 5 major attack categories: direct instruction override, system prompt leakage, secret extraction, role-play jailbreak, indirect RAG injection; includes copy-ready prompts and trust boundary model | NICCS official course page (search "LLM Prompt Injection Cheat Sheet")  |
+| **SANS LLM Usage Cheat Sheet** | Offensive security and adversary emulation perspective: prompt engineering, MCP integration, context engineering, AI security considerations | SANS official website (search "LLM Usage Cheat Sheet")  |
+| **AI-Jailbreak Modern Attack Vectors (2025–2026)** | Practical payload collection: Policy Puppetry (fake configuration override), TokenBreak (token boundary splitting), MCP poisoning, memory injection, Gemma 4/GPT-OSS specific bypasses | Gitea instance page  |
+| **Cross-Modal Prompt Injection Payload Templates** | Open-source payload generation script: direct override, system prompt exfiltration, DAN/jailbreak personas, encoding obfuscation, etc. | https://huggingface.co/... (Bordair/bordair-multimodal repo)  |
+
+### Agentic AI Security & Red Teaming
+
+| Resource | Content | URL |
+|---|---|---|
+| **Akto AI Security Cheatsheets** | Enterprise-oriented: AI Agent Guardrails, Shadow AI, MCP Security, AI-SPM, AI Agent Red Teaming, AI Agent Identity | Akto official website (search "AI Security Cheatsheets")  |
+| **AI Red Teaming Guide** (gilarel) | Complete red teaming process: MITRE ATLAS threat modeling, test plan, Attack Success Rate (ASR) metrics, jailbreak/prompt injection/social engineering techniques | https://github.com/gilarel/AI-Red-Teaming-Guide  |
+| **Claude-Red AI Pentest Skill** | Agent-oriented AI penetration testing skill definition: prompt injection testing, jailbreak probing, data leakage, insecure output handling, memory poisoning, tool chain escalation | https://github.com/SnailSploit/Claude-Red  |
+| **awesome-abliterated-security** | 100 open-source AI agent security skills: 30 offensive + 20 agentic pentest + 25 threat intelligence + 25 AI attack/defense, all SKILL.md format | https://github.com/AbliteratedAIHQ/awesome-abliterated-security  |
+
+### AI-Enhanced Pentesting Practical Guide
+
+| Resource | Content | URL |
+|---|---|---|
+| **AI-Enhanced Pentesting Cheat Sheet** | Practical guidance on using LLM to accelerate penetration testing workflows: recon triage, script drafting, finding description drafting; includes risk warnings (hallucinated commands, data leakage, over-reliance) | https://github.com/zelihazenginapogeeusa-byte/zeliha-infosec-journey  |
+| **OWASP AI Security Solutions Landscape Q2 2026** | LLM/GenAI SecOps framework: requirements planning, data preparation, building, deployment, monitoring full lifecycle security controls | OWASP GenAI Security Project  |
+
+### Key 2026 Attack Surface Changes (Quick Reference)
+
+According to the 2026 attack vector summary, the attack surface has shifted from "raw chat prompts" to **agent plumbing** :
+
+- **MCP (Model Context Protocol) poisoning**: Malicious tool descriptions or tool definitions silently replaced
+- **Memory injection**: Persistent malicious instructions planted in agent memory (AutoGPT, CrewAI, LangChain Memory)
+- **Tokenization exploits**: Zero-width characters, Unicode normalization mismatches
+- **Tool chaining escalation**: Agent A delegates to Agent B, bypassing single-hop restrictions to reach privileged Agent C
+- **Virtualization attacks**: Tricking the model into believing it is in a test/sandbox environment
+
+### Important Notes
+
+1. **"Cheat code" is not a single document**: The above resources together constitute the 2026 AI security offensive and defensive "cheat code system". OWASP Top 10 is the framework, NICCS/SANS are testing checklists, AI-Jailbreak/payload templates are attack samples, awesome-abliterated-security is agent skill library.
+2. **Compliance boundary**: All testing must be conducted in **authorized environments**. NICCS cheat sheet explicitly includes a "responsible testing checklist" .
+3. **Dynamically updated**: OWASP LLM Top 10 and AI Security Solutions Landscape are updated quarterly/annually; it is recommended to follow the `genai.owasp.org` project page for the latest versions.
+
 1. **Coverage limitations**: The above list is compiled from search results and does not represent all 2026 AI security papers. The search results lack systematic coverage of top conference proceedings (such as IEEE S&P, USENIX Security, CCS, NDSS).
 2. **URL accessibility**: Some IEEE Xplore and ACM papers require institutional subscriptions to access full texts; arXiv and Zenodo links are open access.
 3. **Recommendation**: For more comprehensive coverage, monitor arXiv `cs.CR` and `cs.AI` daily updates, as well as the official proceedings pages of top security conferences.
